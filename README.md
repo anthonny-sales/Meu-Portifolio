@@ -1,4 +1,4 @@
-# 👨‍💻 ANOX7N | Portfólio
+# ANOX7N | Portfólio
 
 > Desenvolvendo ideias e transformando-as em soluções digitais.
 
@@ -10,7 +10,7 @@ Sou estudante de Informática e tenho interesse em desenvolvimento web e criaç�
 
 O objetivo deste portfólio é reunir meus projetos, compartilhar minha evolução como desenvolvedor e apresentar um pouco do meu trabalho.
 
-## 🛠️ Tecnologias
+## Tecnologias
 
 As principais tecnologias utilizadas no desenvolvimento:
 
@@ -20,18 +20,17 @@ As principais tecnologias utilizadas no desenvolvimento:
 - **Tailwind CSS** — Estilização e responsividade.
 - **HTML5 e CSS3** — Estrutura e apresentação.
 
-## 🚀 Projetos em destaque
+## Projetos em destaque
 
 Alguns projetos que fazem parte da minha trajetória:
 
 | Projeto | Descrição |
 |---|---|
 | Escola Organizada | Aplicação voltada à organização de atividades, trabalhos, projetos e estudos de estudantes. |
-| MJ Autoelétrica | Projeto de presença digital para uma empresa de serviços automotivos. |
 
 Para conhecer os projetos, acesse meu portfólio.
 
-## 📂 Estrutura do projeto
+## Estrutura do projeto
 
 ```text
 src/
@@ -48,7 +47,7 @@ src/
 public/
 ```
 
-## 💻 Executando localmente
+## Executando localmente
 
 Para executar o projeto na sua máquina:
 
@@ -76,7 +75,7 @@ npm install
 npm run dev
 ```
 
-## 📬 Contato
+## Contato
 
 - **GitHub:** [@ANOX7N](https://github.com/ANOX7N)
 
