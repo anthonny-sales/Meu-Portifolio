@@ -723,7 +723,7 @@ button {
 .projects-grid {
     display: grid;
     grid-template-columns: repeat(6, minmax(0, 1fr));
-    grid-template-rows: repeat(4, minmax(180px, auto));
+    grid-template-rows: auto;
     gap: 20px;
     margin-top: 54px
 }
@@ -748,7 +748,7 @@ button {
 
 .project-featured {
     grid-column: span 4;
-    grid-row: span 2;
+    grid-row: auto;
     display: flex;
     flex-direction: column;
     padding: 22px
@@ -2911,6 +2911,11 @@ body.modal-open {
     font: 700 14px/1.25 var(--font-display);
 }
 
+.project-github-link {
+    display: inline-flex;
+    margin-top: 18px;
+}
+
 @media (max-width: 560px) {
     .flow-card {
         height: auto;
@@ -2950,4 +2955,107 @@ body.modal-open {
     .priority-question strong {
         font-size: 14px;
     }
+}
+
+.skill-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.skill-icon i {
+    font-size: 27px;
+    line-height: 1;
+}
+
+.skill-icon svg {
+    width: 27px;
+    height: 27px;
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 1.7;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+}
+
+.goal-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.goal-icon svg {
+    width: 27px;
+    height: 27px;
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 1.7;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+}
+
+/* Redes sociais do rodapé */
+.footer-socials {
+    display: flex;
+    align-items: center;
+    gap: 22px;
+}
+
+.footer-social-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    color: var(--text-secondary);
+    text-decoration: none;
+    font-size: 13px;
+    transition: color .25s ease;
+}
+
+.footer-social-link svg {
+    width: 17px;
+    height: 17px;
+    fill: currentColor;
+    stroke: currentColor;
+    stroke-width: 1.8;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+}
+
+.footer-social-link:hover {
+    color: var(--red-glow);
+}
+
+@media (max-width: 600px) {
+    .footer-socials {
+        gap: 16px;
+    }
+}
+
+.skill-icon.sql-icon {
+    color: #F29111;
+}
+
+.skill-card:hover .skill-icon.sql-icon {
+    color: #F29111;
+}
+
+.hero-photo {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+}
+
+.about-photo {
+    position: relative;
+    overflow: hidden;
+}
+
+.about-photo-img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
 }
