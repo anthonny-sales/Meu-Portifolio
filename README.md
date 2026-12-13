@@ -44,8 +44,6 @@ Sou estudante do curso técnico de Informática e tenho interesse em desenvolvim
   </tr>
 </table>
 
----
-
 <br><br>
 
 <sub>Desenvolvido por <strong>Anthonny Sales</strong>.</sub>
