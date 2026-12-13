@@ -1,8 +1,14 @@
-<p align="center">   <strong>Anthonny Sales</strong>   <br>   Estudante de Informática | Desenvolvimento Web   <br><br>   <em>Desenvolvendo ideias e transformando-as em soluções digitais.</em> </p>
+ <p align="center">   <strong>Anthonny Sales</strong>   <br>   Estudante de Informática | Desenvolvimento Web   <br><br>   <em>Desenvolvendo ideias e transformando-as em soluções digitais.</em> </p>
 
-<p align="center">   <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5">   <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3">   <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript"> </p>
+<p align="center">
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5">
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3">
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript">
+</p>
 
-<p align="center">   <img src="img/preview.png" alt="Prévia do portfólio de Anthonny Sales" width="100%"> </p>
+<p align="center">
+  <img src="img/preview.png" alt="Prévia do portfólio de Anthonny Sales" width="100%">
+</p>
 
 Sobre o projeto
 
@@ -16,25 +22,29 @@ Projeto em destaque
 
 Escola Organizada
 
-<p align="center">   <img src="img/escola-organizada.png" alt="Projeto Escola Organizada" width="85%"> </p>
+<p align="center">
+  <img src="img/escola-organizada.png" alt="Projeto Escola Organizada" width="85%">
+</p>
 
-Aplicação desenvolvida com a proposta de ajudar estudantes a organizar suas atividades acadêmicas, trabalhos, projetos e estudos.
+Aplicação desenvolvida com o objetivo de ajudar estudantes a organizar sua rotina acadêmica, reunindo atividades, trabalhos, projetos e estudos em um só lugar.
 
-A ideia é tornar a rotina de estudos mais organizada, facilitando o acompanhamento das tarefas e o planejamento das atividades.
+A proposta é facilitar o planejamento e o acompanhamento das tarefas, tornando a organização dos estudos mais prática.
 
 Tecnologias utilizadas
 
+As tecnologias e ferramentas utilizadas no desenvolvimento do portfólio:
+
 Tecnologia
 
-Aplicação
+Finalidade
 
 HTML5
 
-Estrutura e organização do conteúdo
+Estruturação e organização do conteúdo
 
 CSS3
 
-Identidade visual, estilização e responsividade
+Estilização, identidade visual e responsividade
 
 JavaScript
 
@@ -42,29 +52,39 @@ Interatividade e funcionalidades
 
 Google Fonts
 
-Tipografia
+Tipografia e identidade visual
 
 Devicon
 
-Ícones de tecnologias
+Ícones e representação visual das tecnologias
 
-Executando localmente
+Como executar o projeto
 
-Para visualizar o projeto em sua máquina, clone este repositório:
+Você pode executar o portfólio localmente em poucos passos. Não é necessário instalar dependências ou configurar um ambiente de desenvolvimento.
+
+1. Clone o repositório
+
+Abra o terminal e execute:
 
 git clone https://github.com/anthonny-sales/Meu-Portifolio.git
 
-Entre na pasta do projeto:
+2. Acesse a pasta do projeto
 
 cd Meu-Portifolio
 
-Abra o arquivo index.html no navegador ou utilize a extensão Live Server no Visual Studio Code.
+3. Abra o projeto
+
+Abra o arquivo index.html diretamente no navegador.
+
+Para editar os arquivos e visualizar as alterações durante o desenvolvimento, você também pode abrir a pasta no Visual Studio Code e utilizar a extensão Live Server.
 
 Contato
 
+Vamos nos conectar! Acompanhe meus projetos e confira outras iniciativas no meu GitHub.
+
 <p align="center">
   <a href="https://github.com/ANOX7N">
-    <img src="https://img.shields.io/badge/GitHub-ANOX7N-181717?style=for-the-badge&logo=github" alt="GitHub">
+    <img src="https://img.shields.io/badge/Visite%20meu%20GitHub-ANOX7N-181717?style=for-the-badge&logo=github&logoColor=white" alt="Visite meu GitHub">
   </a>
 </p>
 
