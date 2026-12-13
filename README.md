@@ -46,36 +46,6 @@ Sou estudante do curso técnico de Informática e tenho interesse em desenvolvim
 
 ---
 
-## Acesse meu portfólio
-
-<div align="center">
-
-### Conheça minha trajetória e meus projetos.
-
-<a href="https://anthonnysales.vercel.app/">
-  <img src="https://img.shields.io/badge/ACESSAR_PORTFÓLIO-E53935?style=for-the-badge&logo=vercel&logoColor=white" alt="Acessar portfólio">
-</a>
-
-<br><br>
-
-**https://anthonnysales.vercel.app/**
-
-</div>
-
----
-
-## Contato
-
-<div align="center">
-
-### Vamos nos conectar!
-
-Conheça meu perfil e acompanhe meus projetos no GitHub.
-
-<a href="https://github.com/ANOX7N">
-  <img src="https://img.shields.io/badge/GitHub-ANOX7N-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
-</a>
-
 <br><br>
 
 <sub>Desenvolvido por <strong>Anthonny Sales</strong>.</sub>
