@@ -70,7 +70,9 @@ const portfolioProjects = [
                 como ferramenta de desenvolvimento e Tailwind CSS para estilização. Também foram utilizados React
                 Router, Lucide React e LocalStorage.',
 
-      learning: 'Transformar uma necessidade do cotidiano escolar em uma solução digital, trabalhando com gerenciamento de atividades, cálculo de prioridades, organização de projetos e persistência de dados no navegador.'
+      learning: 'Desenvolver uma aplicação orientada à resolução de
+                problemas reais, trabalhando com gerenciamento de atividades, cálculo de prioridades, organização de
+                projetos e armazenamento de dados no navegador.'
     }
   },
 ];
