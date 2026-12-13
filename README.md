@@ -1,86 +1,73 @@
-# ANOX7N | Portfólio
+<p align="center">   <strong>ANOX7N</strong>   <br>   Estudante de Informática | Desenvolvimento Web   <br><br>   <em>Desenvolvendo ideias e transformando-as em soluções digitais.</em> </p>
 
-> Desenvolvendo ideias e transformando-as em soluções digitais.
+<p align="center">   <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5">   <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3">   <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript"> </p>
 
-## Sobre o projeto
+<p align="center">   <img src="img/preview.png" alt="Prévia do portfólio de Anthonny Sales" width="100%"> </p>
 
-Este repositório contém meu portfólio pessoal, desenvolvido para apresentar minha trajetória na área de tecnologia, minhas habilidades e os projetos que venho construindo.
+Sobre o projeto
 
-Sou estudante de Informática e tenho interesse em desenvolvimento web e criação de soluções digitais.
+Este repositório apresenta meu portfólio pessoal, desenvolvido para reunir meus projetos, habilidades e experiências na área de tecnologia.
 
-O objetivo deste portfólio é reunir meus projetos, compartilhar minha evolução como desenvolvedor e apresentar um pouco do meu trabalho.
+Sou estudante do curso técnico de Informática e tenho interesse em desenvolvimento web, criação de interfaces e novas tecnologias.
 
-## Tecnologias
+O portfólio representa um pouco da minha trajetória, do que venho aprendendo e das soluções que busco desenvolver.
 
-As principais tecnologias utilizadas no desenvolvimento:
+Projeto em destaque
 
-- **React** — Construção de interfaces.
-- **TypeScript** — Tipagem e organização do código.
-- **Vite** — Ambiente de desenvolvimento.
-- **Tailwind CSS** — Estilização e responsividade.
-- **HTML5 e CSS3** — Estrutura e apresentação.
+Escola Organizada
 
-## Projetos em destaque
+<p align="center">   <img src="img/escola-organizada.png" alt="Projeto Escola Organizada" width="85%"> </p>
 
-Alguns projetos que fazem parte da minha trajetória:
+Aplicação desenvolvida com a proposta de ajudar estudantes a organizar suas atividades acadêmicas, trabalhos, projetos e estudos.
 
-| Projeto | Descrição |
-|---|---|
-| Escola Organizada | Aplicação voltada à organização de atividades, trabalhos, projetos e estudos de estudantes. |
+A ideia é tornar a rotina de estudos mais organizada, facilitando o acompanhamento das tarefas e o planejamento das atividades.
 
-Para conhecer os projetos, acesse meu portfólio.
+Tecnologias utilizadas
 
-## Estrutura do projeto
+Tecnologia
 
-```text
-src/
-├── components/
-│   ├── portfolio/
-│   └── ui/
-├── content/
-├── img/
-├── integrations/
-├── lib/
-├── routes/
-└── styles.css
+Aplicação
 
-public/
-```
+HTML5
 
-## Executando localmente
+Estrutura e organização do conteúdo
 
-Para executar o projeto na sua máquina:
+CSS3
 
-**1. Clone o repositório**
+Identidade visual, estilização e responsividade
 
-```bash
-git clone https://github.com/ANOX7N/portfolio.git
-```
+JavaScript
 
-**2. Entre na pasta**
+Interatividade e funcionalidades
 
-```bash
-cd portfolio
-```
+Google Fonts
 
-**3. Instale as dependências**
+Tipografia
 
-```bash
-npm install
-```
+Devicon
 
-**4. Inicie o ambiente de desenvolvimento**
+Ícones de tecnologias
 
-```bash
-npm run dev
-```
+Executando localmente
 
-## Contato
+Para visualizar o projeto em sua máquina, clone este repositório:
 
-- **GitHub:** [@ANOX7N](https://github.com/ANOX7N)
+git clone https://github.com/anthonny-sales/Meu-Portifolio.git
 
----
+Entre na pasta do projeto:
+
+cd Meu-Portifolio
+
+Abra o arquivo index.html no navegador ou utilize a extensão Live Server no Visual Studio Code.
+
+Contato
 
 <p align="center">
-  Desenvolvido por <strong>ANOX7N</strong>
+  <a href="https://github.com/ANOX7N">
+    <img src="https://img.shields.io/badge/GitHub-ANOX7N-181717?style=for-the-badge&logo=github" alt="GitHub">
+  </a>
+</p>
+
+<p align="center">
+  Desenvolvido por <strong>Anthonny Sales</strong>.
 </p>
