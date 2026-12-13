@@ -10,7 +10,6 @@ const portfolioProjects = [
     number: '01',
     name: 'Escola Organizada',
     category: 'Projeto acadêmico em equipe',
-    status: 'Em desenvolvimento',
 
     description: 'Uma plataforma de organização escolar que ajuda estudantes a gerenciar atividades, provas, trabalhos e projetos. Seu diferencial é o sistema de prioridade, que considera diferentes fatores para ajudar a identificar o que precisa de atenção primeiro.',
 
