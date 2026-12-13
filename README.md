@@ -1,4 +1,4 @@
-&#x20;\<div align="center">
+ <div align="center">
 
 # ANOX7N
 
@@ -6,17 +6,17 @@
 
 *Desenvolvendo ideias e transformando-as em soluções digitais.*
 
-\<br>
+<br>
 
-\<a href="[https://anthonnysales.vercel.app/](https://anthonnysales.vercel.app/)">
-&#x20; \<img src="[https://img.shields.io/badge/ACESSAR_PORTFÓLIO-Visitar_site-E53935?style=for-the-badge](https://img.shields.io/badge/ACESSAR_PORTFÓLIO-Visitar_site-E53935?style=for-the-badge)" alt="Acessar portfólio">
-\</a>
+<a href="https://anthonnysales.vercel.app/">
+  <img src="https://img.shields.io/badge/PORTFÓLIO-ACESSAR_E_AGORA-E53935?style=for-the-badge&logo=vercel&logoColor=white" alt="Acessar portfólio">
+</a>
 
-\<br>\<br>
+<br><br>
 
-\<img src="img/preview\.png" alt="Prévia do portfólio" width="100%">
+<img src="img/preview.png" alt="Prévia do portfólio" width="100%">
 
-\</div>
+</div>
 
 ---
 
@@ -28,40 +28,56 @@ Sou estudante do curso técnico de Informática e tenho interesse em desenvolvim
 
 ## Projeto em destaque
 
-\<table>   \<tr>     \<td width="55%" align="center">       \<img src="img/escola-organizada.png" alt="Escola Organizada" width="100%">     \</td>     \<td width="45%">       \<h3>Escola Organizada\</h3>       \<p>Uma aplicação pensada para ajudar estudantes a organizar suas atividades acadêmicas, trabalhos, projetos e estudos.\</p>       \<p>O objetivo é facilitar o planejamento da rotina escolar e o acompanhamento das tarefas.\</p>       \<a href="[https://github.com/anthonny-sales/escola-organizada](https://github.com/anthonny-sales/escola-organizada)">         \<img src="[https://img.shields.io/badge/Ver_projeto-GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/Ver_projeto-GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" alt="Ver projeto no GitHub">       \</a>     \</td>   \</tr> \</table>
+<table>
+  <tr>
+    <td width="55%" align="center">
+      <img src="img/escola-organizada.png" alt="Escola Organizada" width="100%">
+    </td>
+    <td width="45%">
+      <h3>Escola Organizada</h3>
+      <p>Uma aplicação pensada para ajudar estudantes a organizar suas atividades acadêmicas, trabalhos, projetos e estudos.</p>
+      <p>O objetivo é facilitar o planejamento da rotina escolar e o acompanhamento das tarefas.</p>
+      <a href="https://github.com/anthonny-sales/escola-organizada">
+        <img src="https://img.shields.io/badge/VER_PROJETO-GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="Ver projeto no GitHub">
+      </a>
+    </td>
+  </tr>
+</table>
 
 ---
 
 ## Acesse meu portfólio
 
-\<div align="center">
+<div align="center">
 
 ### Conheça minha trajetória e meus projetos.
 
-\<a href="[https://anthonnysales.vercel.app/](https://anthonnysales.vercel.app/)">   \<img src="[https://img.shields.io/badge/ACESSAR_PORTFÓLIO-E53935?style=for-the-badge&logo=vercel&logoColor=white](https://img.shields.io/badge/ACESSAR_PORTFÓLIO-E53935?style=for-the-badge\&logo=vercel\&logoColor=white)" alt="Acessar portfólio"> \</a>
+<a href="https://anthonnysales.vercel.app/">
+  <img src="https://img.shields.io/badge/ACESSAR_PORTFÓLIO-E53935?style=for-the-badge&logo=vercel&logoColor=white" alt="Acessar portfólio">
+</a>
 
-\<br>\<br>
+<br><br>
 
-[**anthonnysales.vercel.app**](https://anthonnysales.vercel.app/)
+**https://anthonnysales.vercel.app/**
 
-\</div>
+</div>
 
 ---
 
 ## Contato
 
-\<div align="center">
+<div align="center">
 
 ### Vamos nos conectar!
 
 Conheça meu perfil e acompanhe meus projetos no GitHub.
 
-\<a href="[https://github.com/ANOX7N](https://github.com/ANOX7N)">
-&#x20; \<img src="[https://img.shields.io/badge/GitHub-ANOX7N-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-ANOX7N-181717?style=for-the-badge\&logo=github\&logoColor=white)" alt="GitHub">
-\</a>
+<a href="https://github.com/ANOX7N">
+  <img src="https://img.shields.io/badge/GitHub-ANOX7N-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
+</a>
 
-\<br>\<br>
+<br><br>
 
-\<sub>Desenvolvido por \<strong>Anthonny Sales\</strong>.\</sub>
+<sub>Desenvolvido por <strong>Anthonny Sales</strong>.</sub>
 
-\</div>
+</div>
