@@ -66,7 +66,9 @@ const portfolioProjects = [
                 identificar prioridades e administrar prazos. A proposta é transformar uma simples lista de tarefas em
                 um plano de ação, ajudando o estudante a evitar o acúmulo de atividades.',
 
-      development: 'React e TypeScript na construção da aplicação, Vite no ambiente de desenvolvimento, Tailwind CSS na interface, além de React Router, Lucide React e LocalStorage.',
+      development: 'React e TypeScript na construção da aplicação, Vite
+                como ferramenta de desenvolvimento e Tailwind CSS para estilização. Também foram utilizados React
+                Router, Lucide React e LocalStorage.',
 
       learning: 'Transformar uma necessidade do cotidiano escolar em uma solução digital, trabalhando com gerenciamento de atividades, cálculo de prioridades, organização de projetos e persistência de dados no navegador.'
     }
