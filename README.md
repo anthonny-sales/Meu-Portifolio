@@ -1,93 +1,161 @@
-<p align="center">   <strong>Anthonny Sales</strong>   <br>   Estudante de Informática | Desenvolvimento Web   <br><br>   <em>Desenvolvendo ideias e transformando-as em soluções digitais.</em> </p>
+ <div align="center">
 
-<p align="center">
+  <h1>ANOX7N</h1>
+  <p><strong>Estudante de Informática | Desenvolvimento Web</strong></p>
+  <p><em>Desenvolvendo ideias e transformando-as em soluções digitais.</em></p>
+
+  <br>
+
   <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5">
   <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3">
   <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript">
-</p>
 
-<p align="center">
-  <img src="img/preview.png" alt="Prévia do portfólio de Anthonny Sales" width="100%">
-</p>
+<br><br>
+
+  <img src="img/preview.png" alt="Prévia do portfólio" width="100%">
+
+</div>
 
 Sobre o projeto
 
-Este repositório apresenta meu portfólio pessoal, desenvolvido para reunir meus projetos, habilidades e experiências na área de tecnologia.
+Este é meu portfólio pessoal, criado para apresentar minha trajetória na área de tecnologia, compartilhar projetos e demonstrar minhas habilidades em desenvolvimento.
 
 Sou estudante do curso técnico de Informática e tenho interesse em desenvolvimento web, criação de interfaces e novas tecnologias.
 
-O portfólio representa um pouco da minha trajetória, do que venho aprendendo e das soluções que busco desenvolver.
-
 Projeto em destaque
 
-Escola Organizada
+<table>
+  <tr>
+    <td width="55%" align="center">
+      <img src="img/escola-organizada.png" alt="Escola Organizada" width="100%">
+    </td>
+    <td width="45%">
+      <h3>Escola Organizada</h3>
+      <p>Uma aplicação pensada para ajudar estudantes a organizar suas atividades acadêmicas, trabalhos, projetos e estudos.</p>
+      <p>O objetivo é facilitar o planejamento da rotina escolar e o acompanhamento das tarefas.</p>
+      <p><strong>Tecnologias:</strong></p>
+      <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5">
+      <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" alt="CSS3">
+      <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript">
+    </td>
+  </tr>
+</table>
 
-<p align="center">
-  <img src="img/escola-organizada.png" alt="Projeto Escola Organizada" width="85%">
-</p>
+Tecnologias e ferramentas
 
-Aplicação desenvolvida com o objetivo de ajudar estudantes a organizar sua rotina acadêmica, reunindo atividades, trabalhos, projetos e estudos em um só lugar.
+As ferramentas utilizadas na construção deste portfólio:
 
-A proposta é facilitar o planejamento e o acompanhamento das tarefas, tornando a organização dos estudos mais prática.
+<table>
+  <thead>
+    <tr>
+      <th align="center">Tecnologia</th>
+      <th align="center">Utilização</th>
+      <th align="center">Categoria</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td align="center">
+        <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5">
+      </td>
+      <td>Estruturação e organização do conteúdo.</td>
+      <td align="center">Linguagem de marcação</td>
+    </tr>
+    <tr>
+      <td align="center">
+        <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3">
+      </td>
+      <td>Estilização, identidade visual e responsividade.</td>
+      <td align="center">Estilização</td>
+    </tr>
+    <tr>
+      <td align="center">
+        <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript">
+      </td>
+      <td>Interatividade e funcionalidades.</td>
+      <td align="center">Programação</td>
+    </tr>
+    <tr>
+      <td align="center"><strong>Google Fonts</strong></td>
+      <td>Fontes tipográficas utilizadas no projeto.</td>
+      <td align="center">Tipografia</td>
+    </tr>
+    <tr>
+      <td align="center"><strong>Devicon</strong></td>
+      <td>Ícones para representação de tecnologias.</td>
+      <td align="center">Biblioteca de ícones</td>
+    </tr>
+  </tbody>
+</table>
 
-Tecnologias utilizadas
+Executando localmente
 
-As tecnologias e ferramentas utilizadas no desenvolvimento do portfólio:
+Quer visualizar ou explorar o código do portfólio? Siga as etapas abaixo.
 
-Tecnologia
+<table>
+  <tr>
+    <td width="60">
+      <h2 align="center">01</h2>
+    </td>
+    <td>
+      **Clone o repositório**
 
-Finalidade
+  Baixe uma cópia do projeto para sua máquina.
+</td>
 
-HTML5
-
-Estruturação e organização do conteúdo
-
-CSS3
-
-Estilização, identidade visual e responsividade
-
-JavaScript
-
-Interatividade e funcionalidades
-
-Google Fonts
-
-Tipografia e identidade visual
-
-Devicon
-
-Ícones e representação visual das tecnologias
-
-Como executar o projeto
-
-Você pode executar o portfólio localmente em poucos passos. Não é necessário instalar dependências ou configurar um ambiente de desenvolvimento.
-
-1. Clone o repositório
-
-Abra o terminal e execute:
+  </tr>
+  <tr>
+    <td colspan="2">
 
 git clone https://github.com/anthonny-sales/Meu-Portifolio.git
 
-2. Acesse a pasta do projeto
+  </td>
+  </tr>
+  <tr>
+    <td>
+      <h2 align="center">02</h2>
+    </td>
+    <td>
+      **Acesse a pasta**
+
+  Entre no diretório do projeto pelo terminal.
+</td>
+
+  </tr>
+  <tr>
+    <td colspan="2">
 
 cd Meu-Portifolio
 
-3. Abra o projeto
+  </td>
+  </tr>
+  <tr>
+    <td>
+      <h2 align="center">03</h2>
+    </td>
+    <td>
+      **Abra no navegador**
 
-Abra o arquivo index.html diretamente no navegador.
+  Abra o arquivo `index.html` diretamente no navegador. Para desenvolvimento, utilize o Visual Studio Code com a extensão Live Server.
+</td>
 
-Para editar os arquivos e visualizar as alterações durante o desenvolvimento, você também pode abrir a pasta no Visual Studio Code e utilizar a extensão Live Server.
+  </tr> </table>
+
+<blockquote>   <strong>Observação:</strong> por ser um projeto desenvolvido com HTML, CSS e JavaScript, basta abrir o arquivo principal no navegador para visualizar o portfólio. </blockquote>
 
 Contato
 
-Vamos nos conectar! Acompanhe meus projetos e confira outras iniciativas no meu GitHub.
+<div align="center">
 
-<p align="center">
+  <h3>Vamos nos conectar!</h3>
+  <p>Conheça meu perfil e acompanhe meus projetos no GitHub.</p>
+
   <a href="https://github.com/ANOX7N">
-    <img src="https://img.shields.io/badge/Visite%20meu%20GitHub-ANOX7N-181717?style=for-the-badge&logo=github&logoColor=white" alt="Visite meu GitHub">
+    <img src="https://img.shields.io/badge/GitHub-ANOX7N-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
   </a>
-</p>
 
-<p align="center">
-  Desenvolvido por <strong>Anthonny Sales</strong>.
-</p>
+<br><br>
+
+<sub>Desenvolvido por <strong>Anthonny Sales</strong>.</sub>
+
+</div>
