@@ -60,20 +60,20 @@ const portfolioProjects = [
     ],
 
     caseStudy: {
-      context: 'Criar uma plataforma para ajudar estudantes a organizar sua rotina escolar, reunindo atividades, provas, trabalhos e projetos em um só lugar.',
+  context: 'Criar uma plataforma para ajudar estudantes a organizar sua rotina escolar, reunindo atividades, provas, trabalhos e projetos em um só lugar.',
 
-      challenge: 'A dificuldade de organizar diferentes atividades,
-                identificar prioridades e administrar prazos. A proposta é transformar uma simples lista de tarefas em
-                um plano de ação, ajudando o estudante a evitar o acúmulo de atividades.',
+  challenge: `A dificuldade de organizar diferentes atividades,
+    identificar prioridades e administrar prazos. A proposta é transformar uma simples lista de tarefas em
+    um plano de ação, ajudando o estudante a evitar o acúmulo de atividades.`,
 
-      development: 'React e TypeScript na construção da aplicação, Vite
-                como ferramenta de desenvolvimento e Tailwind CSS para estilização. Também foram utilizados React
-                Router, Lucide React e LocalStorage.',
+  development: `React e TypeScript na construção da aplicação, Vite
+    como ferramenta de desenvolvimento e Tailwind CSS para estilização. Também foram utilizados React
+    Router, Lucide React e LocalStorage.`,
 
-      learning: 'Desenvolver uma aplicação orientada à resolução de
-                problemas reais, trabalhando com gerenciamento de atividades, cálculo de prioridades, organização de
-                projetos e armazenamento de dados no navegador.'
-    }
+  learning: `Desenvolver uma aplicação orientada à resolução de
+    problemas reais, trabalhando com gerenciamento de atividades, cálculo de prioridades, organização de
+    projetos e armazenamento de dados no navegador.`
+}
   },
 ];
 
