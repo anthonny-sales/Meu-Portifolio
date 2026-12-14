@@ -1,6 +1,6 @@
  <div align="center">
 
-# ANOX7N
+# Anthonny Sales
 
 **Estudante de Informática | Desenvolvimento Web**
 
